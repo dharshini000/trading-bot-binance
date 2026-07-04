@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Trading Bot – Python Developer Task
 
 ## Objective
